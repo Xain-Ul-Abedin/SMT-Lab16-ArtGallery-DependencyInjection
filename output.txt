@@ -1,0 +1,13 @@
+﻿=====================================================================
+  ONLINE ART GALLERY - DEPENDENCY INJECTION (LAB 16)
+=====================================================================
+
+[1] Constructor Injection with StripePaymentGateway:
+  [LOG] Starting checkout for 'Midnight Calligraphic Reverie' by Usman Waseem.
+  [Stripe Gateway] Online card charge succeeded: $850.00
+  [LOG] Order confirmed for 'Midnight Calligraphic Reverie'.
+
+[2] Swapping Dependency to CodPaymentGateway:
+  [LOG] Starting checkout for 'Monsoon Horizon' by Hafiza Samina.
+  [COD Gateway]    Cash on Delivery reserved: $420.00
+  [LOG] Order confirmed for 'Monsoon Horizon'.
